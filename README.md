@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-I'm Samuel Alexander, an embedded and edge-AI engineer in Indonesia. I build robots, cameras and gadgets with AI inside, and publish my projects as open-source guides.
+I'm Samuel Alexander, an embedded and edge-AI engineer. I build robots, cameras and gadgets with AI inside, and publish my projects as open-source guides.
 
 That's my face above, seen by nine AI models that run together on a small Qualcomm board. I draw the 3D view from their results. [How it works](https://github.com/SamuelAlexander/dragonwing-exploded-face)
 
@@ -15,8 +15,8 @@ That's my face above, seen by nine AI models that run together on a small Qualco
     <td width="50%" valign="top"><img src="images/eye.gif" width="420" alt="My eye up close, and next to it a dungeon game whose explorer walks where I look"><br><b><a href="https://github.com/SamuelAlexander/edge-impulse-fomo-eye-tracker">Eye tracker</a></b><br>I play this game with my eyes. The 56 KB model runs on the camera board.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="images/robot.gif" width="420" alt="A small robot on a desk turns to follow my face"><br><b><a href="https://github.com/SamuelAlexander/face-following-robot-uno-q">Face-following robot</a></b><br>It finds a face and steers toward it, 10 to 15 frames a second.</td>
-    <td width="50%" valign="top"><img src="images/tap.gif" width="420" alt="A see-through copy of a forgotten gear rises from a tray and settles on the empty pin"><br><b><a href="https://github.com/SamuelAlexander/dragonwing-tap-the-gap">Tap the Gap</a></b><br>It learns an assembly step from a 5 second clip, then shows the part you forgot. The workbench video is AI-generated. The app draws the see-through gear.</td>
+    <td width="50%" valign="top"><img src="images/table.gif" width="420" alt="A hand passes over a bet. Two red chips become three, and the app shows the late chip in red"><br><b><a href="https://github.com/SamuelAlexander/dragonwing-table-twin">Table Twin</a></b><br>It reads a play-money blackjack table and spots the chip that came late.</td>
+    <td width="50%" valign="top"><img src="images/gate.gif" width="420" alt="People walk through station gates, seen from above. Two pass on the same ticket and the lane turns red"><br><b><a href="https://github.com/SamuelAlexander/dragonwing-fare-gate">Fare Gate</a></b><br>It counts heads while the gate counts tickets, and catches two people on the same ticket.</td>
   </tr>
 </table>
 
